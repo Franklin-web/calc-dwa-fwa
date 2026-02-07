@@ -1,0 +1,9 @@
+{
+  "name": "dwa-fwa-root",
+  "private": true,
+  "scripts": {
+    "dev": "npm --prefix CalcDwaFwa run dev",
+    "build": "npm --prefix CalcDwaFwa run build",
+    "preview": "npm --prefix CalcDwaFwa run preview"
+  }
+}
